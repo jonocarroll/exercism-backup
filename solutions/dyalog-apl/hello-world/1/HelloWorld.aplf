@@ -1,0 +1,5 @@
+HelloWorld←{
+    ⍝ A monadic function: ⍵ is a dummy argument, which it ignores.
+    ⍝ Return the greeting.
+    'Hello, World!'
+}
