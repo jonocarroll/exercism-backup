@@ -1,0 +1,5 @@
+Leap←{
+    ⍝ A monadic function: ⍵ is a year.
+    ⍝ Return 1 if ⍵ is a leap year, and 0 if it isn't.
+    ≠⌿0=4 100 400∘.|⍵
+}
